@@ -7,6 +7,21 @@ name = "satviz"
 version = "0.0.0"
 description = "Scientific satellite visualization library"
 requires-python = ">=3.11"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+  {name = "Anderson Alves Coelho"}
+]
+
+
+dependencies = [
+  "ee>=0.4",
+  "geemap>=0.37",
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "pandas>=2.0",
+  "scipy>=1.10"
+]
 
 [tool.setuptools]
 package-dir = {"" = "src"}
