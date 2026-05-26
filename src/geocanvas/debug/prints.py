@@ -1,8 +1,8 @@
-from satviz.layer import Layer
+from geocanvas.layer import Layer
 
 
 def debug_layer(layer: Layer) -> None:
-    print("\n[SatViz] Layer Debug")
+    print("\n[geocanvas] Layer Debug")
     print(f"Title       : {layer.title}")
     print(f"Bands       : {layer.bands}")
     print(f"Render Mode : {layer.render_mode}")

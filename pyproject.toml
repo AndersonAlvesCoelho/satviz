@@ -3,19 +3,19 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "satviz"
-version = "0.0.0"
+name = "geocanvas"
+version = "0.1.0"
 description = "Scientific satellite visualization library"
 requires-python = ">=3.11"
 readme = "README.md"
-license = {text = "MIT"}
+license = "MIT"
 authors = [
   {name = "Anderson Alves Coelho"}
 ]
 
 
 dependencies = [
-  "ee>=0.4",
+  "earthengine-api>=1.0.0",
   "geemap>=0.37",
   "matplotlib>=3.8",
   "numpy>=1.26",

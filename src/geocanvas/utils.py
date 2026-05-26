@@ -16,7 +16,7 @@ def apply_theme(theme: str = "dark") -> None:
 def build_cmap(cmap):
     if isinstance(cmap, list):
         return LinearSegmentedColormap.from_list(
-            "satviz_custom",
+            "geocanvas_custom",
             cmap,
         )
 
