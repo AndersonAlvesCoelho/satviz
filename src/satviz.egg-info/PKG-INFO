@@ -6,3 +6,9 @@ Author: Anderson Alves Coelho
 License: MIT
 Requires-Python: >=3.11
 Description-Content-Type: text/markdown
+Requires-Dist: ee>=0.4
+Requires-Dist: geemap>=0.37
+Requires-Dist: matplotlib>=3.8
+Requires-Dist: numpy>=1.26
+Requires-Dist: pandas>=2.0
+Requires-Dist: scipy>=1.10

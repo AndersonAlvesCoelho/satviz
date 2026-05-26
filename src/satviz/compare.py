@@ -3,7 +3,7 @@ import math
 import matplotlib.pyplot as plt
 import numpy as np
 
-from satviz.debug.prints import debug_layer
+# from satviz.debug.prints import debug_layer
 from satviz.layer import Layer
 from satviz.utils import (
     apply_theme,
@@ -74,8 +74,8 @@ def compare(
 
     for ax, layer in zip(axes, layers):
 
-        if debug:
-            debug_layer(layer)
+        # if debug:
+        #     debug_layer(layer)
 
         array = ee_to_array(
             image=layer.image,

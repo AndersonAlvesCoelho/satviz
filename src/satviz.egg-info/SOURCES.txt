@@ -11,5 +11,6 @@ src/satviz/utils.py
 src/satviz.egg-info/PKG-INFO
 src/satviz.egg-info/SOURCES.txt
 src/satviz.egg-info/dependency_links.txt
+src/satviz.egg-info/requires.txt
 src/satviz.egg-info/top_level.txt
 src/satviz/debug/prints.py
