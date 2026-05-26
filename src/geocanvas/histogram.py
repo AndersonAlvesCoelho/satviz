@@ -1,8 +1,8 @@
 import matplotlib.pyplot as plt
 import numpy as np
 
-from satviz.layer import Layer
-from satviz.utils import apply_theme
+from geocanvas.layer import Layer
+from geocanvas.utils import apply_theme
 
 DEFAULT_COLORS = [
     "limegreen",
@@ -127,7 +127,7 @@ def histogram(
 
             except ImportError:
 
-                print("[SatViz] scipy not installed. " "KDE disabled.")
+                print("[geocanvas] scipy not installed. " "KDE disabled.")
 
         if show_mean:
 

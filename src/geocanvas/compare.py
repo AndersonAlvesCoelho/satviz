@@ -3,16 +3,16 @@ import math
 import matplotlib.pyplot as plt
 import numpy as np
 
-# from satviz.debug.prints import debug_layer
-from satviz.layer import Layer
-from satviz.utils import (
+from geocanvas.debug.prints import debug_layer
+from geocanvas.layer import Layer
+from geocanvas.utils import (
     apply_theme,
     build_cmap,
     ee_to_array,
     flatten_axes,
     hide_unused_axes,
 )
-from satviz.statistics import calculate_range
+from geocanvas.statistics import calculate_range
 
 MAX_LAYERS = 4
 
@@ -30,7 +30,7 @@ def compare(
         raise ValueError("At least one layer is required.")
 
     if len(layers) > MAX_LAYERS:
-        raise ValueError(f"SatViz currently supports up to {MAX_LAYERS} layers.")
+        raise ValueError(f"geocanvas currently supports up to {MAX_LAYERS} layers.")
 
     apply_theme(theme)
 
